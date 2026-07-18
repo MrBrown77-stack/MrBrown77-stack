@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I am Chukwudi Okwara
 
-<!--
-**MrBrown77-stack/MrBrown77-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI Automation Engineer
 
-Here are some ideas to get you started:
+Currently upskilling through the Advanced AI Automation Engineer
+Program at NECA ICT Academy, in partnership with ITF.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build intelligent systems that automate business processes,
+eliminate repetitive work, and enable data-driven decisions at scale.
+
+Tech Stack: Python | Pandas | Scikit-learn | XGBoost | OpenAI API |
+
+LangChain | Streamlit | Supabase | Zapier | Make | n8n
+
+Connect:  | masky_jnr-portfolio.lovable.app |  chukwudiokwara813@gmail.com
